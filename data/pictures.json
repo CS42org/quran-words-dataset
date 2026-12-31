@@ -1294,6 +1294,38 @@
   "changes": null
  },
  {
+  "key": "scene_afaw_kathuru",
+  "file": "images/scenes/afaw_kathuru.jpg",
+  "kind": "scene",
+  "title": "حتى عفوا",
+  "note": "عفوا هنا: كثروا ونموا، أي كثرت أموالهم وأولادهم، وليس من العفو بمعنى المسامحة.",
+  "verse": "7:95",
+  "words": [
+   3191
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_afw_fadl",
+  "file": "images/scenes/afw_fadl.jpg",
+  "kind": "scene",
+  "title": "العفو: ما زاد عن الحاجة",
+  "note": "العفو هنا: ما زاد عن حاجة الإنسان وأهله من المال، وليس العفو بمعنى المسامحة.",
+  "verse": "2:219",
+  "words": [
+   2593
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_ahilla",
   "file": "images/scenes/ahilla.jpg",
   "kind": "scene",
@@ -1327,6 +1359,23 @@
   "changes": null
  },
  {
+  "key": "scene_akif_bad",
+  "file": "images/scenes/akif_bad.jpg",
+  "kind": "scene",
+  "title": "العاكف والباد",
+  "note": "العاكف: المقيم بمكة. والباد: القادم إليها من خارجها. وهما في المسجد الحرام سواء.",
+  "verse": "22:25",
+  "words": [
+   2159,
+   2160
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_aknan",
   "file": "images/scenes/aknan.jpg",
   "kind": "scene",
@@ -1337,6 +1386,57 @@
    3343,
    3722,
    3723
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_akwab",
+  "file": "images/scenes/akwab.jpg",
+  "kind": "scene",
+  "title": "الكوب والإبريق والكأس",
+  "note": "الكوب: إناء بلا عروة ولا خرطوم. والإبريق: له عروة وخرطوم. والكأس الدهاق: الممتلئة. والقوارير: الزجاج الصافي. والرسم لأواني الدنيا.",
+  "verse": "56:18",
+  "words": [
+   198,
+   253,
+   395,
+   792
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_alamat",
+  "file": "images/scenes/alamat.jpg",
+  "kind": "scene",
+  "title": "وعلامات",
+  "note": "العلامات: معالم يُعرف بها الطريق نهارًا كالجبال ونحوها، وفي الليل يهتدي المسافرون بالنجوم.",
+  "verse": "16:16",
+  "words": [
+   3690
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_alanna_hadid",
+  "file": "images/scenes/alanna_hadid.jpg",
+  "kind": "scene",
+  "title": "تليين الحديد",
+  "note": "ألان الله الحديد لداود عليه السلام، فكان في يده كالعجين، يصنع منه الدروع بلا نار ولا مطرقة.",
+  "verse": "34:10",
+  "words": [
+   1321
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1358,6 +1458,90 @@
    1516,
    1591,
    1592
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_alwah",
+  "file": "images/scenes/alwah.jpg",
+  "kind": "scene",
+  "title": "الألواح",
+  "note": "الألواح: صفائح عريضة كُتبت فيها التوراة لموسى عليه السلام. ونسختها: ما كُتب فيها.",
+  "verse": "7:145",
+  "words": [
+   3213,
+   3220
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_anfal",
+  "file": "images/scenes/anfal.jpg",
+  "kind": "scene",
+  "title": "الغنائم وقسمتها",
+  "note": "الأنفال والغنائم: ما يؤخذ من العدو في القتال. تُجمع ثم يُخرج خُمسها كما بيّنت الآية، والباقي للمقاتلين. والغُلول: أخذ شيء منها خفية قبل القسمة.",
+  "verse": "3:161",
+  "words": [
+   2767,
+   3253,
+   3277
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_aqlam_quraa",
+  "file": "images/scenes/aqlam_quraa.jpg",
+  "kind": "scene",
+  "title": "إلقاء الأقلام",
+  "note": "اختلفوا أيهم يكفل مريم، فأجروا القرعة بإلقاء أقلامهم في الماء، أي سهام القرعة، فأصابت زكريا عليه السلام.",
+  "verse": "3:44",
+  "words": [
+   2691
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_aqwam",
+  "file": "images/scenes/aqwam.jpg",
+  "kind": "scene",
+  "title": "ديار الأقوام",
+  "note": "إرم: قبيلة عاد، وكانت منازلها بالأحقاف في جنوب الجزيرة. وتُبّع: لقب ملوك حِمْير باليمن.",
+  "verse": "89:7",
+  "words": [
+   404,
+   1058
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_aqwat",
+  "file": "images/scenes/aqwat.jpg",
+  "kind": "scene",
+  "title": "أقوات الأرض",
+  "note": "الأقوات: ما يعيش به الناس من الطعام. وقد قدّر الله في كل أرض أرزاقًا لأهلها.",
+  "verse": "41:10",
+  "words": [
+   1230
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1400,6 +1584,56 @@
   "changes": null
  },
  {
+  "key": "scene_asbat",
+  "file": "images/scenes/asbat.jpg",
+  "kind": "scene",
+  "title": "الأسباط",
+  "note": "الأسباط: ذرية أبناء يعقوب عليه السلام الاثني عشر، صار كل واحد منهم أصلًا لقبيلة.",
+  "verse": "7:160",
+  "words": [
+   2529,
+   2924,
+   3226
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_asfad",
+  "file": "images/scenes/asfad.jpg",
+  "kind": "scene",
+  "title": "الأصفاد",
+  "note": "الأصفاد: القيود والسلاسل. وكان من الشياطين الذين سخّرهم الله لسليمان عليه السلام من هو مقيّد بها.",
+  "verse": "38:38",
+  "words": [
+   1542
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_asin",
+  "file": "images/scenes/asin.jpg",
+  "kind": "scene",
+  "title": "الماء الآسن",
+  "note": "الماء الآسن: الذي تغيّر طعمه وريحه من طول بقائه. وأنهار الجنة ماؤها غير آسن، أي لا يتغير أبدًا. والرسم لماء الدنيا.",
+  "verse": "47:15",
+  "words": [
+   848
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_asr",
   "file": "images/scenes/asr.jpg",
   "kind": "scene",
@@ -1409,6 +1643,22 @@
   "words": [
    3546,
    3555
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_atharu_ard",
+  "file": "images/scenes/atharu_ard.jpg",
+  "kind": "scene",
+  "title": "إثارة الأرض",
+  "note": "أثاروا الأرض: حرثوها وقلبوا ترابها للزراعة.",
+  "verse": "30:9",
+  "words": [
+   1731
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1471,6 +1721,54 @@
   "changes": null
  },
  {
+  "key": "scene_awtad_jund",
+  "file": "images/scenes/awtad_jund.jpg",
+  "kind": "scene",
+  "title": "فرعون ذو الأوتاد",
+  "note": "الأوتاد هنا: الجنود الذين ثبّتوا ملكه، كما تثبّت الأوتاد الخيمة. وقيل: أوتاد كان يعذّب بها الناس.",
+  "verse": "89:10",
+  "words": [
+   407
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_awzar_harb",
+  "file": "images/scenes/awzar_harb.jpg",
+  "kind": "scene",
+  "title": "أوزار الحرب",
+  "note": "الأوزار هنا: أثقال الحرب من سلاح وعُدّة. و«تضع الحرب أوزارها»: أي تنتهي.",
+  "verse": "47:4",
+  "words": [
+   845
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_badiya",
+  "file": "images/scenes/badiya.jpg",
+  "kind": "scene",
+  "title": "بادون في الأعراب",
+  "note": "بادون: نازلون في البادية مع الأعراب. تمنى المنافقون ذلك ليكونوا بعيدين عن المدينة وقت القتال.",
+  "verse": "33:20",
+  "words": [
+   1831
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_badr",
   "file": "images/scenes/badr.jpg",
   "kind": "scene",
@@ -1498,6 +1796,23 @@
    3025,
    3026,
    3027
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_bakhs_darahim",
+  "file": "images/scenes/bakhs_darahim.jpg",
+  "kind": "scene",
+  "title": "وشروه بثمن بخس",
+  "note": "شروه هنا: باعوه، بدراهم قليلة تُعدّ عدًّا، لأنهم كانوا فيه من الزاهدين، أي غير الراغبين. وكان الناس يعدّون القليل ويزنون الكثير.",
+  "verse": "12:20",
+  "words": [
+   3533,
+   3534
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1534,6 +1849,22 @@
   "verse": "12:43",
   "words": [
    3549
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_baqiyyat_allah",
+  "file": "images/scenes/baqiyyat_allah.jpg",
+  "kind": "scene",
+  "title": "بقيّة الله",
+  "note": "ما يبقى لكم من الربح الحلال بعد إيفاء الكيل والميزان، فهو خير لكم من الزيادة الحرام.",
+  "verse": "11:86",
+  "words": [
+   3500
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1582,6 +1913,40 @@
   "changes": null
  },
  {
+  "key": "scene_bayat_qaila",
+  "file": "images/scenes/bayat_qaila.jpg",
+  "kind": "scene",
+  "title": "البيات والقيلولة",
+  "note": "بياتًا: ليلًا وهم نائمون. وقائلون: من القيلولة، وهي الراحة وقت الظهيرة.",
+  "verse": "7:4",
+  "words": [
+   3141,
+   3142
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_bid",
+  "file": "images/scenes/bid.jpg",
+  "kind": "scene",
+  "title": "البِضع",
+  "note": "البِضع: من ثلاث إلى تسع. وهو في سورة يوسف سبع سنين عند أكثر المفسرين، وفي سورة الروم المدة التي غلبت الروم بعدها.",
+  "verse": "12:42",
+  "words": [
+   1729,
+   3548
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_bir",
   "file": "images/scenes/bir.jpg",
   "kind": "scene",
@@ -1591,6 +1956,22 @@
   "words": [
    2188,
    2189
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_bitana",
+  "file": "images/scenes/bitana.jpg",
+  "kind": "scene",
+  "title": "البِطانة",
+  "note": "بطانة الثوب: قماشه الداخلي الذي يلي الجسد. ثم سُمي بها الأصدقاء المقرّبون الذين يُطلعون على الأسرار.",
+  "verse": "3:118",
+  "words": [
+   2731
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1627,6 +2008,56 @@
    957,
    1073,
    1762
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dahd",
+  "file": "images/scenes/dahd.jpg",
+  "kind": "scene",
+  "title": "الدَّحْض",
+  "note": "الدحض: الزلق الذي لا تثبت عليه القدم. فالحجة الداحضة: الباطلة التي لا تثبت، ويدحضوا الحق: يبطلوه.",
+  "verse": "42:16",
+  "words": [
+   942,
+   1146
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dahr",
+  "file": "images/scenes/dahr.jpg",
+  "kind": "scene",
+  "title": "الدهر والعصر",
+  "note": "الدهر: الزمان الطويل، ليال وأيام تتعاقب. والعصر في السورة هو الدهر، وقيل: هو وقت العصر أو صلاته.",
+  "verse": "103:1",
+  "words": [
+   527,
+   1088
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dari",
+  "file": "images/scenes/dari.jpg",
+  "kind": "scene",
+  "title": "الضريع",
+  "note": "الضريع: نبت ذو شوك لاصق بالأرض، يسمى الشِّبرِق وهو رطب، فإذا يبس سُمّي ضريعًا، ولا ترعاه الدواب. والرسم للتوضيح فقط.",
+  "verse": "88:6",
+  "words": [
+   393
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1686,6 +2117,87 @@
   "changes": null
  },
  {
+  "key": "scene_dharra",
+  "file": "images/scenes/dharra.jpg",
+  "kind": "scene",
+  "title": "مثقال ذرة",
+  "note": "المثقال: الوزن. والذرة: النملة الصغيرة جدا، وقيل: ما يُرى في شعاع الشمس من الغبار. وليست الذرة المعروفة في العلم الحديث.",
+  "verse": "99:7",
+  "words": [
+   501
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dhibh",
+  "file": "images/scenes/dhibh.jpg",
+  "kind": "scene",
+  "title": "ذِبح عظيم",
+  "note": "الذِّبح بكسر الذال: ما يُذبح. وهو هنا كبش عظيم فدى الله به إسماعيل عليه السلام.",
+  "verse": "37:107",
+  "words": [
+   1487
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dhu_zufur",
+  "file": "images/scenes/dhu_zufur.jpg",
+  "kind": "scene",
+  "title": "كل ذي ظُفُر",
+  "note": "ذو الظُّفُر: كل حيوان لم تنشق قدمه، كالإبل والنعام. حُرّم ذلك على اليهود جزاء بغيهم.",
+  "verse": "6:146",
+  "words": [
+   3127
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dhubab_salb",
+  "file": "images/scenes/dhubab_salb.jpg",
+  "kind": "scene",
+  "title": "وإن يسلبهم الذباب شيئًا",
+  "note": "لو أخذ الذباب شيئًا مما يوضع عند الأصنام لم تقدر على أن تسترده منه، فكيف تُعبد من دون الله؟",
+  "verse": "22:73",
+  "words": [
+   2198,
+   2199
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_dif",
+  "file": "images/scenes/dif.jpg",
+  "kind": "scene",
+  "title": "الدفء من الأنعام",
+  "note": "الدفء هنا: ما يُلبس ويُتغطى به من أصواف الأنعام وأوبارها وأشعارها.",
+  "verse": "16:5",
+  "words": [
+   3682
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_dighth",
   "file": "images/scenes/dighth.jpg",
   "kind": "scene",
@@ -1724,6 +2236,22 @@
   "changes": null
  },
  {
+  "key": "scene_dula",
+  "file": "images/scenes/dula.jpg",
+  "kind": "scene",
+  "title": "كي لا يكون دُولة",
+  "note": "الدُّولة: المال الذي يتداوله قوم بينهم وحدهم. فقُسم الفيء حتى لا يبقى دائرًا بين الأغنياء، ويُحرم منه الفقراء. وليست بمعنى البلد.",
+  "verse": "59:7",
+  "words": [
+   618
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_duluk",
   "file": "images/scenes/duluk.jpg",
   "kind": "scene",
@@ -1734,6 +2262,25 @@
    1887,
    1888,
    2885
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_fakk",
+  "file": "images/scenes/fakk.jpg",
+  "kind": "scene",
+  "title": "فكّ الرقبة",
+  "note": "فكّ الرقبة وتحريرها: عتق العبد من الرق. وفي الرقاب: في عتق العبيد. وتفادوهم: تدفعون المال لإطلاق الأسرى.",
+  "verse": "90:13",
+  "words": [
+   422,
+   2494,
+   2556,
+   3015
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1777,6 +2324,83 @@
   "changes": null
  },
  {
+  "key": "scene_faqr",
+  "file": "images/scenes/faqr.jpg",
+  "kind": "scene",
+  "title": "الفقر والجوع",
+  "note": "العيلة والإملاق والبأساء والخصاصة: الفقر والحاجة. والمخمصة والمسغبة: الجوع الشديد. وذو المتربة: من لصق بالتراب من شدة فقره.",
+  "verse": "90:16",
+  "words": [
+   423,
+   425,
+   620,
+   1865,
+   2167,
+   2554,
+   2945,
+   3057,
+   3131,
+   3319
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_farth",
+  "file": "images/scenes/farth.jpg",
+  "kind": "scene",
+  "title": "من بين فرث ودم",
+  "note": "الفرث: ما في الكرش من بقايا الطعام. ومن بين الفرث والدم يخرج اللبن خالصًا سائغًا، أي سهل المرور في الحلق.",
+  "verse": "16:66",
+  "words": [
+   3710,
+   3711
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_fath",
+  "file": "images/scenes/fath.jpg",
+  "kind": "scene",
+  "title": "الفتح والأفواج",
+  "note": "الفتح: فتح مكة في السنة الثامنة للهجرة. وبعده جاءت وفود القبائل من أنحاء الجزيرة يدخلون في الإسلام جماعات.",
+  "verse": "110:1",
+  "words": [
+   562,
+   563
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_fay",
+  "file": "images/scenes/fay.jpg",
+  "kind": "scene",
+  "title": "الفيء والركاب",
+  "note": "أفاء: ردّه بلا قتال. وأوجفتم: أسرعتم. والرِّكاب: الإبل التي تُركب، وليست الرُّكّاب. فأموال بني النضير أُخذت بلا سير خيل ولا إبل.",
+  "verse": "59:6",
+  "words": [
+   615,
+   616,
+   617
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_fijaj",
   "file": "images/scenes/fijaj.jpg",
   "kind": "scene",
@@ -1787,6 +2411,80 @@
    13,
    104,
    981
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_fisal",
+  "file": "images/scenes/fisal.jpg",
+  "kind": "scene",
+  "title": "الحمل والفصال",
+  "note": "الفصال: فطام الرضيع، وتمامه عامان. ومدة الحمل والرضاع معًا ثلاثون شهرًا: ستة أشهر أقل الحمل، وأربعة وعشرون للرضاع. والأشُدّ: كمال القوة والعقل.",
+  "verse": "46:15",
+  "words": [
+   830,
+   831,
+   1767
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_furush",
+  "file": "images/scenes/furush.jpg",
+  "kind": "scene",
+  "title": "النمارق والزرابي والأرائك",
+  "note": "النمارق: الوسائد. والزرابي والعبقري: البسط الفاخرة. والرفرف: وسائد أو فرش خضر. والأرائك: الأسرّة المزيّنة. والرسم للتوضيح فقط.",
+  "verse": "88:15",
+  "words": [
+   338,
+   396,
+   397,
+   783,
+   784
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ghalayan",
+  "file": "images/scenes/ghalayan.jpg",
+  "kind": "scene",
+  "title": "درجات حرارة الماء",
+  "note": "الحميم: الماء الشديد الحرارة. و«آنٍ» و«آنية» في وصف الماء: ما بلغ غاية الحرارة، وليست من الأواني. والرسم لقدر من قدور الدنيا للتوضيح.",
+  "verse": "55:44",
+  "words": [
+   9,
+   246,
+   392,
+   778,
+   1064
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ghanamayn",
+  "file": "images/scenes/ghanamayn.jpg",
+  "kind": "scene",
+  "title": "الشاة بين القطيعين",
+  "note": "المذبذب: المتردد الذي لا يستقر. وفي الحديث: مثل المنافق كمثل الشاة الحائرة بين قطيعين، تذهب إلى هذا مرة وإلى ذاك مرة.",
+  "verse": "4:143",
+  "words": [
+   2914
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1836,6 +2534,23 @@
   "words": [
    3475,
    3476
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ghishawa",
+  "file": "images/scenes/ghishawa.jpg",
+  "kind": "scene",
+  "title": "الغشاوة والبصر الحديد",
+  "note": "الغشاوة: غطاء على البصر فلا يرى الحق. فإذا كُشف الغطاء صار البصر حديدا، أي حادّا نافذا، وليس المقصود معدن الحديد.",
+  "verse": "50:22",
+  "words": [
+   900,
+   1087
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -1902,6 +2617,61 @@
   "changes": null
  },
  {
+  "key": "scene_habl_hufra",
+  "file": "images/scenes/habl_hufra.jpg",
+  "kind": "scene",
+  "title": "الحبل وشفا الحفرة",
+  "note": "الشفا: الحافة. وحبل الله: عهده ودينه، من تمسك به نجا. ويُطلق الحبل أيضًا على العهد والأمان.",
+  "verse": "3:103",
+  "words": [
+   2720,
+   2721,
+   2723,
+   2724,
+   2726
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hadab",
+  "file": "images/scenes/hadab.jpg",
+  "kind": "scene",
+  "title": "الحَدَب",
+  "note": "الحدب: المكان المرتفع من الأرض. والمعنى أنهم يخرجون من كل ناحية مسرعين.",
+  "verse": "21:96",
+  "words": [
+   2134
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hajj_map",
+  "file": "images/scenes/hajj_map.jpg",
+  "kind": "scene",
+  "title": "خريطة مناسك الحج",
+  "note": "أفضتم من عرفات: اندفعتم منها إلى مزدلفة ثم منى. والمناسك والشعائر: أعمال الحج ومعالمه. ومحلّ الهدي: الحرم.",
+  "verse": "2:198",
+  "words": [
+   2175,
+   2176,
+   2526,
+   2576
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_hamida",
   "file": "images/scenes/hamida.jpg",
   "kind": "scene",
@@ -1943,6 +2713,71 @@
   "changes": null
  },
  {
+  "key": "scene_hanidh",
+  "file": "images/scenes/hanidh.jpg",
+  "kind": "scene",
+  "title": "العجل الحنيذ",
+  "note": "الحنيذ: المشوي على حجارة محماة في حفرة من الأرض.",
+  "verse": "11:69",
+  "words": [
+   3489
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_haraj_shajar",
+  "file": "images/scenes/haraj_shajar.jpg",
+  "kind": "scene",
+  "title": "الحَرَج",
+  "note": "الحَرَج: الضيق الشديد. ومنه الحَرَجة: الشجر الملتف الذي لا يجد فيه الراعي ولا الدابة منفذًا.",
+  "verse": "4:65",
+  "words": [
+   2851,
+   2952
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_harf",
+  "file": "images/scenes/harf.jpg",
+  "kind": "scene",
+  "title": "على حرف",
+  "note": "الحرف: الطرف. شُبّه من يعبد الله وهو شاك بمن هو على طرف جبل لا يثبت، فإن أصابه خير بقي، وإن أصابته شدة رجع.",
+  "verse": "22:11",
+  "words": [
+   2151
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_harur",
+  "file": "images/scenes/harur.jpg",
+  "kind": "scene",
+  "title": "الظل والحرور",
+  "note": "الحرور: شدة الحر والريح الحارة. ضُرب مع الظل مثلًا لشيئين لا يستويان، كالمؤمن والكافر.",
+  "verse": "35:21",
+  "words": [
+   1380
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_hashim",
   "file": "images/scenes/hashim.jpg",
   "kind": "scene",
@@ -1965,6 +2800,22 @@
   "changes": null
  },
  {
+  "key": "scene_hasib",
+  "file": "images/scenes/hasib.jpg",
+  "kind": "scene",
+  "title": "الحاصب",
+  "note": "الحاصب: ريح شديدة تحمل الحجارة الصغيرة وترمي بها.",
+  "verse": "67:17",
+  "words": [
+   15
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_hasid",
   "file": "images/scenes/hasid.jpg",
   "kind": "scene",
@@ -1975,6 +2826,120 @@
    891,
    2096,
    3122
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hibal_maqtua",
+  "file": "images/scenes/hibal_maqtua.jpg",
+  "kind": "scene",
+  "title": "تقطّع الأسباب",
+  "note": "السبب في الأصل: الحبل الذي يُتوصل به إلى الشيء، ثم قيل لكل صلة ومودة. فتقطعت الأسباب: انقطع كل ما كان يصل بينهم.",
+  "verse": "2:166",
+  "words": [
+   2547
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hidad",
+  "file": "images/scenes/hidad.jpg",
+  "kind": "scene",
+  "title": "الحِداد",
+  "note": "الحِداد: جمع حديد، أي القاطع. شُبّهت ألسنة المنافقين في شدة كلامهم بالسيوف القاطعة.",
+  "verse": "33:19",
+  "words": [
+   1828
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hijaj",
+  "file": "images/scenes/hijaj.jpg",
+  "kind": "scene",
+  "title": "ثماني حِجج",
+  "note": "الحِجج: جمع حِجّة بكسر الحاء، وهي السنة. كان الأجل ثماني سنوات، فإن أتمها عشرًا فذلك فضل منه.",
+  "verse": "28:27",
+  "words": [
+   1642
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hijara_qulub",
+  "file": "images/scenes/hijara_qulub.jpg",
+  "kind": "scene",
+  "title": "من الحجارة ما يتفجر منه الماء",
+  "note": "قست القلوب: صلبت حتى صارت كالحجارة أو أشد. ومن الحجارة ما يتفجر منه النهر، وما يتشقق فيخرج منه الماء، وما يهبط، أي يسقط من أعلى الجبل.",
+  "verse": "2:74",
+  "words": [
+   2485,
+   2486
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_him",
+  "file": "images/scenes/him.jpg",
+  "kind": "scene",
+  "title": "شرب الهيم",
+  "note": "الهيم: إبل أصابها داء العطش، فهي تشرب ولا تروى.",
+  "verse": "56:55",
+  "words": [
+   800
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hudaybiya",
+  "file": "images/scenes/hudaybiya.jpg",
+  "kind": "scene",
+  "title": "الحديبية: الإحصار والهدي المعكوف",
+  "note": "أُحصرتم: مُنعتم من الوصول إلى البيت. والمعكوف: المحبوس. مُنع المسلمون عند الحديبية قرب مكة، وحُبس الهدي فلم يبلغ الحرم.",
+  "verse": "48:25",
+  "words": [
+   867,
+   2572
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_hujurat",
+  "file": "images/scenes/hujurat.jpg",
+  "kind": "scene",
+  "title": "الحجرات",
+  "note": "الحجرات: بيوت أزواج النبي ﷺ، وكانت غرفًا صغيرة بجوار المسجد. والرسم للتقريب.",
+  "verse": "49:4",
+  "words": [
+   877
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2035,6 +3000,22 @@
   "changes": null
  },
  {
+  "key": "scene_ihram",
+  "file": "images/scenes/ihram.jpg",
+  "kind": "scene",
+  "title": "ثياب الإحرام",
+  "note": "حُرُم: جمع مُحرِم، وهو من دخل في الحج أو العمرة. ويلبس الرجل إزارًا ورداء، ولا يحل له الصيد حتى يتحلل.",
+  "verse": "5:1",
+  "words": [
+   2933
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_ijtath",
   "file": "images/scenes/ijtath.jpg",
   "kind": "scene",
@@ -2043,6 +3024,22 @@
   "verse": "14:26",
   "words": [
    3638
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ilaf",
+  "file": "images/scenes/ilaf.jpg",
+  "kind": "scene",
+  "title": "رحلة الشتاء والصيف",
+  "note": "الإيلاف: الاعتياد. اعتادت قريش رحلتين آمنتين للتجارة: في الشتاء إلى اليمن، وفي الصيف إلى الشام.",
+  "verse": "106:1",
+  "words": [
+   546
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2067,6 +3064,44 @@
   "changes": null
  },
  {
+  "key": "scene_infaq_wasat",
+  "file": "images/scenes/infaq_wasat.jpg",
+  "kind": "scene",
+  "title": "بين التقتير والتبذير",
+  "note": "اليد المغلولة كناية عن البخل، والتقتير: التضييق في النفقة، والتبذير: إنفاق المال في غير حقه حتى يبقى صاحبه محسورًا لا شيء معه. والقوام: الوسط بين ذلك.",
+  "verse": "17:29",
+  "words": [
+   1861,
+   1863,
+   1864,
+   1898,
+   2327,
+   2328,
+   3352
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_insilakh",
+  "file": "images/scenes/insilakh.jpg",
+  "kind": "scene",
+  "title": "جلد الحية المنسلخ",
+  "note": "انسلخ منها: خرج منها وتركها، كما تخرج الحية من جلدها. وهو مثل لمن آتاه الله آياته فتركها.",
+  "verse": "7:175",
+  "words": [
+   3236
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_isar",
   "file": "images/scenes/isar.jpg",
   "kind": "scene",
@@ -2075,6 +3110,55 @@
   "verse": "2:266",
   "words": [
    2642
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ishar",
+  "file": "images/scenes/ishar.jpg",
+  "kind": "scene",
+  "title": "العشار المعطلة",
+  "note": "العشار: النوق الحوامل في شهرها العاشر، وكانت أغلى أموال العرب. وعُطّلت: تُركت بلا راع. ومثله «سدى»: مهملًا.",
+  "verse": "81:4",
+  "words": [
+   301,
+   302
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_isra_map",
+  "file": "images/scenes/isra_map.jpg",
+  "kind": "scene",
+  "title": "الإسراء",
+  "note": "أسرى به: سار به ليلًا، من المسجد الحرام في مكة إلى المسجد الأقصى في بيت المقدس.",
+  "verse": "17:1",
+  "words": [
+   1839
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_istamara",
+  "file": "images/scenes/istamara.jpg",
+  "kind": "scene",
+  "title": "واستعمركم فيها",
+  "note": "أي جعلكم عُمّارًا للأرض، تسكنونها وتبنون فيها وتزرعون. وليس من الاستعمار بمعناه المعروف اليوم.",
+  "verse": "11:61",
+  "words": [
+   3486
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2100,6 +3184,38 @@
   "changes": null
  },
  {
+  "key": "scene_istinas",
+  "file": "images/scenes/istinas.jpg",
+  "kind": "scene",
+  "title": "حتى تستأنسوا",
+  "note": "تستأنسوا: تستأذنوا قبل الدخول، ثم تسلّموا على أهل البيت.",
+  "verse": "24:27",
+  "words": [
+   2258
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_istinbat",
+  "file": "images/scenes/istinbat.jpg",
+  "kind": "scene",
+  "title": "الاستنباط",
+  "note": "الاستنباط: استخراج الشيء من باطنه. وأصله إخراج الماء من قاع البئر عند حفرها. والذين يستنبطونه: أهل العلم الذين يستخرجون حقيقة الأمر.",
+  "verse": "4:83",
+  "words": [
+   2863
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_jala",
   "file": "images/scenes/jala.jpg",
   "kind": "scene",
@@ -2109,6 +3225,56 @@
   "words": [
    608,
    612
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_jama_mal",
+  "file": "images/scenes/jama_mal.jpg",
+  "kind": "scene",
+  "title": "جمع مالا وعدّده",
+  "note": "عدّده: أحصاه مرة بعد مرة. وأوعى: حفظه في الأوعية ومنع حقه. والخير في سورة العاديات: المال.",
+  "verse": "104:2",
+  "words": [
+   84,
+   510,
+   533
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_jamuh",
+  "file": "images/scenes/jamuh.jpg",
+  "kind": "scene",
+  "title": "يجمحون",
+  "note": "أصله من جموح الفرس، أي إسراعه حين لا يرده اللجام. والمعنى أنهم لو وجدوا مكانًا يهربون إليه لأسرعوا إليه لا يردهم شيء.",
+  "verse": "9:57",
+  "words": [
+   3344
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_janah_dhull",
+  "file": "images/scenes/janah_dhull.jpg",
+  "kind": "scene",
+  "title": "جناح الذل",
+  "note": "مَثَل للتواضع واللين مع الوالدين، كما يخفض الطائر جناحه على فراخه رحمة بها.",
+  "verse": "17:24",
+  "words": [
+   1859
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2144,6 +3310,41 @@
    1930,
    1931,
    1932
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_jar_junub",
+  "file": "images/scenes/jar_junub.jpg",
+  "kind": "scene",
+  "title": "الجار الجُنُب والصاحب بالجَنب",
+  "note": "الجار ذو القربى: جار من أقاربك. والجار الجُنُب: جار لا قرابة بينك وبينه. والصاحب بالجَنب: الرفيق في السفر وغيره.",
+  "verse": "4:36",
+  "words": [
+   2830,
+   2831
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_jasu",
+  "file": "images/scenes/jasu.jpg",
+  "kind": "scene",
+  "title": "فجاسوا خلال الديار",
+  "note": "جاسوا: ترددوا بين البيوت مفسدين. وخلال الديار: وسطها. والتتبير: الإهلاك والتدمير.",
+  "verse": "17:5",
+  "words": [
+   1843,
+   1844,
+   1847
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2188,6 +3389,40 @@
   "changes": null
  },
  {
+  "key": "scene_jilbab",
+  "file": "images/scenes/jilbab.jpg",
+  "kind": "scene",
+  "title": "الجلباب",
+  "note": "الجلباب: ثوب واسع تلبسه المرأة فوق ثيابها. ويدنين: يُرخينه ويُسدلنه.",
+  "verse": "33:59",
+  "words": [
+   1299,
+   1300
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_jimalat",
+  "file": "images/scenes/jimalat.jpg",
+  "kind": "scene",
+  "title": "جمالة صفر",
+  "note": "الجمالة: الإبل. والصفر هنا: السود المائلة إلى الصفرة. شُبّه بها الشرر في لونه وكثرته، وشُبّه بالقصر في عظمه.",
+  "verse": "77:33",
+  "words": [
+   226,
+   227
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_judhadh",
   "file": "images/scenes/judhadh.jpg",
   "kind": "scene",
@@ -2223,6 +3458,23 @@
   "changes": null
  },
  {
+  "key": "scene_kafur",
+  "file": "images/scenes/kafur.jpg",
+  "kind": "scene",
+  "title": "الكافور والزنجبيل",
+  "note": "الكافور: مادة بيضاء طيبة الرائحة باردة تُستخرج من شجر. والزنجبيل: جذر نبات طيب الطعم حارّ. والرسم لما نعرفه في الدنيا.",
+  "verse": "76:5",
+  "words": [
+   191,
+   199
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_kahf",
   "file": "images/scenes/kahf.jpg",
   "kind": "scene",
@@ -2234,6 +3486,22 @@
    1916,
    1917,
    1919
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_kalala",
+  "file": "images/scenes/kalala.jpg",
+  "kind": "scene",
+  "title": "الكلالة",
+  "note": "الكلالة: من مات وليس له والد ولا ولد، فيرثه إخوته وأخواته.",
+  "verse": "4:12",
+  "words": [
+   2805
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2267,6 +3535,40 @@
   "words": [
    138,
    139
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_kazm",
+  "file": "images/scenes/kazm.jpg",
+  "kind": "scene",
+  "title": "الكظم",
+  "note": "أصل الكظم: حبس الشيء عند امتلائه، كالقربة تُملأ ثم يُشدّ فمها. والكاظم غيظه: من امتلأ غضبًا فحبسه. والكظيم: الممتلئ غمًّا.",
+  "verse": "3:134",
+  "words": [
+   986,
+   1158,
+   2746
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_khab",
+  "file": "images/scenes/khab.jpg",
+  "kind": "scene",
+  "title": "الخبء",
+  "note": "الخبء: كل شيء مخبوء مستور. فخبء السماء المطر، وخبء الأرض النبات، في قول أكثر المفسرين.",
+  "verse": "27:25",
+  "words": [
+   2394
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2310,6 +3612,26 @@
   "changes": null
  },
  {
+  "key": "scene_khatm",
+  "file": "images/scenes/khatm.jpg",
+  "kind": "scene",
+  "title": "الختم والغلاف",
+  "note": "الختم والطبع: إغلاق الشيء بخاتم فلا يدخله شيء. والغُلف: ما عليه غلاف. والأكنّة: الأغطية. وهو تشبيه لقلوب لا يصل إليها الحق.",
+  "verse": "2:7",
+  "words": [
+   1177,
+   2423,
+   2497,
+   3048,
+   3194
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_khawiya",
   "file": "images/scenes/khawiya.jpg",
   "kind": "scene",
@@ -2342,6 +3664,56 @@
   "changes": null
  },
  {
+  "key": "scene_khulata",
+  "file": "images/scenes/khulata.jpg",
+  "kind": "scene",
+  "title": "الخلطاء",
+  "note": "الخلطاء: الشركاء الذين اختلطت أموالهم. والنعجة: أنثى الضأن.",
+  "verse": "38:24",
+  "words": [
+   1527,
+   1530
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_khumud",
+  "file": "images/scenes/khumud.jpg",
+  "kind": "scene",
+  "title": "الخمود",
+  "note": "خمدت النار: انطفأت وسكنت. وشُبّه بها القوم حين هلكوا فسكنت حركتهم، كالرماد الخامد.",
+  "verse": "21:15",
+  "words": [
+   1413,
+   2097
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_khusuf",
+  "file": "images/scenes/khusuf.jpg",
+  "kind": "scene",
+  "title": "خسوف القمر",
+  "note": "الخسوف: ذهاب ضوء القمر. والرسم لخسوف نعرفه في الدنيا، والآية عن ذهاب نور القمر يوم القيامة.",
+  "verse": "75:8",
+  "words": [
+   172
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_kunnas",
   "file": "images/scenes/kunnas.jpg",
   "kind": "scene",
@@ -2353,6 +3725,39 @@
    312,
    732,
    733
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_lahth",
+  "file": "images/scenes/lahth.jpg",
+  "kind": "scene",
+  "title": "يلهث",
+  "note": "اللهث: أن يخرج الكلب لسانه ويتنفس بسرعة. يفعل ذلك متعبًا ومستريحًا. وهو مثل لمن يبقى على ضلاله، وُعظ أو لم يوعظ.",
+  "verse": "7:176",
+  "words": [
+   3238
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_lam_yatasannah",
+  "file": "images/scenes/lam_yatasannah.jpg",
+  "kind": "scene",
+  "title": "طعام لم يتسنّه وعظام تُنشز",
+  "note": "لم يتسنّه: لم يتغير طعامه وشرابه مع مرور مئة عام. ونُنشزها: نرفع عظام الحمار ونركّب بعضها على بعض.",
+  "verse": "2:259",
+  "words": [
+   2633,
+   2634
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2401,6 +3806,25 @@
   "changes": null
  },
  {
+  "key": "scene_libas_rish",
+  "file": "images/scenes/libas_rish.jpg",
+  "kind": "scene",
+  "title": "اللباس والريش",
+  "note": "أنزل الله لباسًا يواري، أي يستر العورة، وريشًا، وهو لباس الزينة والتجمل. ومن الزينة المأمور بها عند الصلاة: الثياب الساترة.",
+  "verse": "7:26",
+  "words": [
+   3151,
+   3152,
+   3155,
+   3156
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_lujji",
   "file": "images/scenes/lujji.jpg",
   "kind": "scene",
@@ -2409,6 +3833,22 @@
   "verse": "24:40",
   "words": [
    2278
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_lulu",
+  "file": "images/scenes/lulu.jpg",
+  "kind": "scene",
+  "title": "اللؤلؤ المكنون",
+  "note": "المكنون: المصون المستور. شُبّه خدم أهل الجنة في صفائهم باللؤلؤ وهو في صدفه لم تمسّه الأيدي.",
+  "verse": "52:24",
+  "words": [
+   725
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2457,6 +3897,23 @@
   "changes": null
  },
  {
+  "key": "scene_madyan_map",
+  "file": "images/scenes/madyan_map.jpg",
+  "kind": "scene",
+  "title": "تلقاء مدين",
+  "note": "تلقاء مدين: جهتها، وهي في شمال غرب جزيرة العرب. وسواء السبيل: وسط الطريق المستقيم.",
+  "verse": "28:22",
+  "words": [
+   1634,
+   1635
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_mafatih",
   "file": "images/scenes/mafatih.jpg",
   "kind": "scene",
@@ -2473,6 +3930,54 @@
   "changes": null
  },
  {
+  "key": "scene_mahshura",
+  "file": "images/scenes/mahshura.jpg",
+  "kind": "scene",
+  "title": "الطير محشورة",
+  "note": "محشورة: مجموعة. كانت الطير تجتمع مع داود عليه السلام فتسبّح معه.",
+  "verse": "38:19",
+  "words": [
+   1521
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_makan_suwa",
+  "file": "images/scenes/makan_suwa.jpg",
+  "kind": "scene",
+  "title": "مكانًا سوى",
+  "note": "مكانًا مستويًا وسطًا، تتساوى مسافته بين الفريقين.",
+  "verse": "20:58",
+  "words": [
+   2048
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_mamnun",
+  "file": "images/scenes/mamnun.jpg",
+  "kind": "scene",
+  "title": "غير ممنون",
+  "note": "الممنون هنا: المقطوع. وأجر المؤمنين غير ممنون، أي لا ينقطع ولا ينقص.",
+  "verse": "95:6",
+  "words": [
+   471
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_mann",
   "file": "images/scenes/mann.jpg",
   "kind": "scene",
@@ -2481,6 +3986,39 @@
   "verse": "2:57",
   "words": [
    2465
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_marij",
+  "file": "images/scenes/marij.jpg",
+  "kind": "scene",
+  "title": "أمر مريج",
+  "note": "المريج: المختلط المضطرب. فالمكذبون لا يثبتون في القرآن على قول واحد، مرة يقولون سحر، ومرة شعر، ومرة كهانة.",
+  "verse": "50:5",
+  "words": [
+   887
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_masarif_zakat",
+  "file": "images/scenes/masarif_zakat.jpg",
+  "kind": "scene",
+  "title": "مصارف الزكاة الثمانية",
+  "note": "تُصرف الزكاة لثمانية أصناف. منهم العاملون عليها، وهم الذين يجمعونها، والغارمون، وهم الذين عليهم ديون لا يقدرون على سدادها.",
+  "verse": "9:60",
+  "words": [
+   3346,
+   3347
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2516,6 +4054,61 @@
   "words": [
    766,
    1448
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_matbaun",
+  "file": "images/scenes/matbaun.jpg",
+  "kind": "scene",
+  "title": "فأتبعوهم مشرقين",
+  "note": "لحق فرعون وجنوده ببني إسرائيل وقت شروق الشمس، حتى رأى كل فريق الآخر والبحر أمامهم. والدَّرَك: أن يلحق العدو بهم.",
+  "verse": "26:60",
+  "words": [
+   2058,
+   2346,
+   2350,
+   2351,
+   3440
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_mathaba",
+  "file": "images/scenes/mathaba.jpg",
+  "kind": "scene",
+  "title": "مثابة للناس",
+  "note": "المثابة: المرجع. يأتي الناس إلى البيت من كل جهة، ثم يرجعون إلى أهلهم، ثم يعودون إليه. وآمّين البيت: قاصدين إليه.",
+  "verse": "2:125",
+  "words": [
+   2522,
+   2936
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_mathna_furada",
+  "file": "images/scenes/mathna_furada.jpg",
+  "kind": "scene",
+  "title": "مثنى وفرادى ورباع",
+  "note": "ألفاظ لما يأتي مجموعات متساوية: فرادى من الفرد، ومثنى من الاثنين، ورباع من الأربعة.",
+  "verse": "34:46",
+  "words": [
+   1355,
+   1356,
+   1362
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2576,6 +4169,40 @@
   "changes": null
  },
  {
+  "key": "scene_mayl_mizan",
+  "file": "images/scenes/mayl_mizan.jpg",
+  "kind": "scene",
+  "title": "الجَنَف والعَول",
+  "note": "الجَنَف: الميل عن العدل، وهو في الآية في الوصية. وتعولوا: تميلوا وتظلموا. ومنه قول العرب: ميزان عائل، أي مائل.",
+  "verse": "2:182",
+  "words": [
+   2559,
+   2794
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_maymana",
+  "file": "images/scenes/maymana.jpg",
+  "kind": "scene",
+  "title": "الميمنة والمشأمة",
+  "note": "الميمنة من اليمين، والمشأمة من الشمال، والعرب تسمي اليد اليسرى الشؤمى. فمن وقف عند الكعبة مستقبلًا المشرق كان اليمن عن يمينه والشام عن شماله.",
+  "verse": "90:18",
+  "words": [
+   426,
+   427
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_midad",
   "file": "images/scenes/midad.jpg",
   "kind": "scene",
@@ -2618,6 +4245,141 @@
   "changes": null
  },
  {
+  "key": "scene_mihrab",
+  "file": "images/scenes/mihrab.jpg",
+  "kind": "scene",
+  "title": "تسوّروا المحراب",
+  "note": "تسوّروا: صعدوا السور ونزلوا منه. والمحراب: مكان العبادة، وهو هنا مصلّى داود عليه السلام، لا تجويف القبلة. والمحاريب: المساجد والأبنية الرفيعة.",
+  "verse": "38:21",
+  "words": [
+   1326,
+   1523,
+   1524
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_mishar",
+  "file": "images/scenes/mishar.jpg",
+  "kind": "scene",
+  "title": "المعشار",
+  "note": "المعشار: العُشر، أي جزء من عشرة. فما بلغ كفار مكة عُشر ما أُعطيت الأمم قبلهم.",
+  "verse": "34:45",
+  "words": [
+   1352
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_muallaqa",
+  "file": "images/scenes/muallaqa.jpg",
+  "kind": "scene",
+  "title": "كالمعلّقة",
+  "note": "المعلّقة: من تُركت لا هي زوجة لها حقها ولا مطلّقة، كالشيء المعلّق لا هو على الأرض ولا هو مستقر فوقها.",
+  "verse": "4:129",
+  "words": [
+   2904
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_mudhammatan",
+  "file": "images/scenes/mudhammatan.jpg",
+  "kind": "scene",
+  "title": "مدهامتان",
+  "note": "المدهامّة: التي اشتدت خضرتها حتى مالت إلى السواد من كثرة الريّ. والرسم للتوضيح فقط.",
+  "verse": "55:64",
+  "words": [
+   781
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_muhkam",
+  "file": "images/scenes/muhkam.jpg",
+  "kind": "scene",
+  "title": "المحكم والمتشابه",
+  "note": "المحكم: ما كان معناه واضحًا لا يحتمل غيره. والمتشابه: ما يحتمل أكثر من معنى، فيُفهم بردّه إلى المحكم.",
+  "verse": "3:7",
+  "words": [
+   2665,
+   2666
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_muhl",
+  "file": "images/scenes/muhl.jpg",
+  "kind": "scene",
+  "title": "المهل والدهان",
+  "note": "المهل: عكر الزيت الذي يرسب في أسفله. والدهان: الزيت، وقيل: الجلد الأحمر. شُبّهت بهما السماء حين تذوب ويتغير لونها يوم القيامة.",
+  "verse": "70:8",
+  "words": [
+   76,
+   776
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_mukataba",
+  "file": "images/scenes/mukataba.jpg",
+  "kind": "scene",
+  "title": "الكتاب: عقد العتق",
+  "note": "الكتاب هنا: عقد بين المملوك ومالكه، يدفع المملوك بموجبه مالًا على أقساط، فإذا أتمّها صار حرًّا.",
+  "verse": "24:33",
+  "words": [
+   2267
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_munajjam",
+  "file": "images/scenes/munajjam.jpg",
+  "kind": "scene",
+  "title": "نزول القرآن مفرَّقًا",
+  "note": "نزل القرآن شيئًا بعد شيء في نحو ثلاث وعشرين سنة، ولم ينزل جملة واحدة، ليثبّت الله به قلب نبيه ﷺ، ويُقرأ على الناس على مهل.",
+  "verse": "17:106",
+  "words": [
+   1901,
+   2088,
+   2313,
+   2314
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_munhamir",
   "file": "images/scenes/munhamir.jpg",
   "kind": "scene",
@@ -2626,6 +4388,39 @@
   "verse": "54:11",
   "words": [
    749
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_muqmah",
+  "file": "images/scenes/muqmah.jpg",
+  "kind": "scene",
+  "title": "الإقماح",
+  "note": "البعير القامح: الذي يرفع رأسه عن الماء ويغضّ بصره. والمقمحون: من رفعت الأغلال رؤوسهم فلا يرون طريقهم، وهو مثل لمن أعرض عن الهدى.",
+  "verse": "36:8",
+  "words": [
+   1402
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_muqtir",
+  "file": "images/scenes/muqtir.jpg",
+  "kind": "scene",
+  "title": "على الموسع قدره وعلى المقتر قدره",
+  "note": "الموسع: الغني. والمقتر: القليل المال. وكلٌّ منهما يعطي المطلّقة متاعًا بحسب قدرته.",
+  "verse": "2:236",
+  "words": [
+   2610,
+   2611
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2727,6 +4522,54 @@
   "changes": null
  },
  {
+  "key": "scene_mutasaddi",
+  "file": "images/scenes/mutasaddi.jpg",
+  "kind": "scene",
+  "title": "جبل متصدع",
+  "note": "المتصدع: المتشقق. ضرب الله هذا المثل ليبيّن عظمة القرآن: لو أُنزل على جبل لتشقق من خشية الله.",
+  "verse": "59:21",
+  "words": [
+   627
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_muzjat",
+  "file": "images/scenes/muzjat.jpg",
+  "kind": "scene",
+  "title": "البضاعة المزجاة",
+  "note": "مال قليل رديء لا يرغب فيه التجار. قيل: دراهم رديئة، وقيل: صوف وسمن ونحوهما من متاع أهل البادية.",
+  "verse": "12:88",
+  "words": [
+   3580
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nafaq_sullam",
+  "file": "images/scenes/nafaq_sullam.jpg",
+  "kind": "scene",
+  "title": "نفق في الأرض وسلّم في السماء",
+  "note": "النفق: ممر محفور تحت الأرض. والمعنى: لو استطعت أن تتخذ نفقًا في الأرض أو سلّمًا إلى السماء فتأتيهم بآية فافعل، فالهداية بيد الله.",
+  "verse": "6:35",
+  "words": [
+   3054
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_nafashat",
   "file": "images/scenes/nafashat.jpg",
   "kind": "scene",
@@ -2760,6 +4603,22 @@
   "changes": null
  },
  {
+  "key": "scene_naiq",
+  "file": "images/scenes/naiq.jpg",
+  "kind": "scene",
+  "title": "ينعق بما لا يسمع إلا نداء",
+  "note": "ينعق: يصيح بالغنم. وهي تسمع الصوت ولا تفهم المعنى، وكذلك من يُدعى إلى الحق فلا يعقله.",
+  "verse": "2:171",
+  "words": [
+   2551
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_najdayn",
   "file": "images/scenes/najdayn.jpg",
   "kind": "scene",
@@ -2778,6 +4637,22 @@
   "changes": null
  },
  {
+  "key": "scene_najwa_badan",
+  "file": "images/scenes/najwa_badan.jpg",
+  "kind": "scene",
+  "title": "ننجّيك ببدنك",
+  "note": "أي نلقي جسدك على نجوة، وهي المكان المرتفع من الأرض، ليراك من بعدك فيعتبروا. وليس المعنى إنقاذه من الغرق.",
+  "verse": "10:92",
+  "words": [
+   3441
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_nakid",
   "file": "images/scenes/nakid.jpg",
   "kind": "scene",
@@ -2786,6 +4661,22 @@
   "verse": "7:58",
   "words": [
    3172
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nakkiru",
+  "file": "images/scenes/nakkiru.jpg",
+  "kind": "scene",
+  "title": "تنكير عرش ملكة سبأ",
+  "note": "أمر سليمان عليه السلام أن يُغيَّر شكل عرش ملكة سبأ، ليرى هل تعرفه. فالتنكير: تغيير الشيء حتى يصعب التعرّف عليه، والرسم للتقريب.",
+  "verse": "27:41",
+  "words": [
+   2403
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2828,6 +4719,126 @@
   "changes": null
  },
  {
+  "key": "scene_naqb",
+  "file": "images/scenes/naqb.jpg",
+  "kind": "scene",
+  "title": "لم يعلوه ولم ينقبوه",
+  "note": "يظهروه: يصعدوا فوقه، فلم يقدروا لارتفاعه وملاسته. والنقب: الخرق، فلم يقدروا عليه لصلابته.",
+  "verse": "18:97",
+  "words": [
+   1974,
+   1975
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nar",
+  "file": "images/scenes/nar.jpg",
+  "kind": "scene",
+  "title": "أجزاء النار",
+  "note": "الشواظ: لهب لا دخان معه، ومثله المارج في قول. واليحموم: الدخان الشديد السواد. والشرر: ما يتطاير من النار. وخبت النار: سكن لهيبها. والرسم لنار الدنيا.",
+  "verse": "55:35",
+  "words": [
+   225,
+   765,
+   775,
+   797,
+   1897
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nasab_sihr",
+  "file": "images/scenes/nasab_sihr.jpg",
+  "kind": "scene",
+  "title": "النسب والصهر والحفدة",
+  "note": "النسب: قرابة الولادة، والصهر: قرابة الزواج. والحفدة: أولاد الأولاد، والموالي في سورة مريم: الأقارب من جهة الأب، كالإخوة وأبناء العم.",
+  "verse": "16:72",
+  "words": [
+   1984,
+   2322,
+   3715
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nasf_yamm",
+  "file": "images/scenes/nasf_yamm.jpg",
+  "kind": "scene",
+  "title": "لننسفنّه في اليم",
+  "note": "النسف هنا: أن يُذرّ الشيء في الهواء حتى يتفرق، وليس التفجير. فقد أُحرق العجل، ثم ذُرّ ما بقي منه في البحر.",
+  "verse": "20:97",
+  "words": [
+   2069
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nasi",
+  "file": "images/scenes/nasi.jpg",
+  "kind": "scene",
+  "title": "النسيء",
+  "note": "كان أهل الجاهلية يؤخرون حرمة شهر المحرّم إلى صفر، فيستحلون القتال في المحرّم، ثم يحرّمون صفرًا مكانه ليوافقوا عدد الأشهر الحرم الأربعة.",
+  "verse": "9:37",
+  "words": [
+   3327,
+   3328
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nasiyat_dabba",
+  "file": "images/scenes/nasiyat_dabba.jpg",
+  "kind": "scene",
+  "title": "الناصية",
+  "note": "الناصية: مقدّم الرأس وما عليه من شعر. والمعنى أن كل دابة تحت ملك الله وتصرفه.",
+  "verse": "11:56",
+  "words": [
+   3483
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nasy_mansiyy",
+  "file": "images/scenes/nasy_mansiyy.jpg",
+  "kind": "scene",
+  "title": "النَّسي المنسي",
+  "note": "النَّسي: الشيء الحقير الذي يُلقى ويُنسى، فلا يُذكر ولا يُطلب، كوتد قديم أو قطعة حبل.",
+  "verse": "19:23",
+  "words": [
+   1996
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_nataq",
   "file": "images/scenes/nataq.jpg",
   "kind": "scene",
@@ -2837,6 +4848,59 @@
   "words": [
    2502,
    3235
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_natiha",
+  "file": "images/scenes/natiha.jpg",
+  "kind": "scene",
+  "title": "ما حُرّم أكله من الميتة",
+  "note": "المنخنقة: ماتت خنقًا. والموقوذة: ضُربت حتى ماتت. والمتردية: سقطت من مكان عالٍ. والنطيحة: نطحتها أخرى. فهذه حرام إلا ما أُدرك حيًّا فذُبح.",
+  "verse": "5:3",
+  "words": [
+   2939,
+   2940,
+   2941,
+   2942
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nazira",
+  "file": "images/scenes/nazira.jpg",
+  "kind": "scene",
+  "title": "نظرة إلى ميسرة",
+  "note": "العسرة: ضيق الحال وعدم القدرة على السداد. فالنظرة: تأخير موعد الدين وإمهال المدين إلى أن يتيسر حاله.",
+  "verse": "2:280",
+  "words": [
+   2653,
+   2654
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_nuzul",
+  "file": "images/scenes/nuzul.jpg",
+  "kind": "scene",
+  "title": "النُّزُل",
+  "note": "النُّزُل في الأصل: ما يُهيّأ للضيف من طعام ومكان عند نزوله. فالمعنى: ما أعده الله للمتقين كرامة لهم. والرسم لضيافة الدنيا.",
+  "verse": "3:198",
+  "words": [
+   1254,
+   2789
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2882,6 +4946,22 @@
   "changes": null
  },
  {
+  "key": "scene_qaryatayn",
+  "file": "images/scenes/qaryatayn.jpg",
+  "kind": "scene",
+  "title": "القريتان",
+  "note": "القريتان: مكة والطائف. تمنى المشركون أن ينزل القرآن على رجل عظيم من إحداهما.",
+  "verse": "43:31",
+  "words": [
+   998
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_qasas",
   "file": "images/scenes/qasas.jpg",
   "kind": "scene",
@@ -2891,6 +4971,22 @@
   "words": [
    1952,
    1953
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_qasd_mashy",
+  "file": "images/scenes/qasd_mashy.jpg",
+  "kind": "scene",
+  "title": "القصد في المشي",
+  "note": "القصد: التوسط. فالمشي المطلوب وسط بين البطء الشديد والإسراع، بسكينة ووقار.",
+  "verse": "31:19",
+  "words": [
+   1775
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2918,6 +5014,38 @@
   "changes": null
  },
  {
+  "key": "scene_qasr_salat",
+  "file": "images/scenes/qasr_salat.jpg",
+  "kind": "scene",
+  "title": "قصر الصلاة",
+  "note": "قصر الصلاة في السفر: أن تُصلّى الظهر والعصر والعشاء ركعتين بدل أربع. أما الفجر والمغرب فلا تُقصر.",
+  "verse": "4:101",
+  "words": [
+   2883
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_qatiran",
+  "file": "images/scenes/qatiran.jpg",
+  "kind": "scene",
+  "title": "القَطِران",
+  "note": "مادة سوداء لزجة تُستخرج من الشجر وتشتعل بسرعة، وكانت تُطلى بها الإبل المصابة بالجرب. والرسم للتوضيح فقط.",
+  "verse": "14:50",
+  "words": [
+   3650
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_qawaid",
   "file": "images/scenes/qawaid.jpg",
   "kind": "scene",
@@ -2926,6 +5054,41 @@
   "verse": "2:127",
   "words": [
    2525
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_qibla",
+  "file": "images/scenes/qibla.jpg",
+  "kind": "scene",
+  "title": "تحويل القبلة",
+  "note": "كان المسلمون في المدينة يستقبلون بيت المقدس، ثم أُمروا أن يستقبلوا الكعبة. والشطر: الجهة. والوِجهة: القبلة التي يُتوجه إليها. وولّاهم: صرفهم.",
+  "verse": "2:144",
+  "words": [
+   2533,
+   2536,
+   2538
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_qita_mutajawirat",
+  "file": "images/scenes/qita_mutajawirat.jpg",
+  "kind": "scene",
+  "title": "قطع متجاورات",
+  "note": "قطع من الأرض متجاورة: هذه خصبة تُنبت، وتلك سبخة مالحة لا تُنبت. وتُسقى الثمار بماء واحد ويختلف أُكُلها، أي ثمرها وطعمه.",
+  "verse": "13:4",
+  "words": [
+   3594,
+   3596
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -2966,6 +5129,41 @@
   "changes": null
  },
  {
+  "key": "scene_qussih",
+  "file": "images/scenes/qussih.jpg",
+  "kind": "scene",
+  "title": "قُصّيه عن جُنُب",
+  "note": "أخرج آل فرعون التابوت من النهر وأخذوه. وقُصّيه: اتبعي أثره، وعن جُنُب: من مكان بعيد.",
+  "verse": "28:8",
+  "words": [
+   1612,
+   1618,
+   1619
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_rabaib",
+  "file": "images/scenes/rabaib.jpg",
+  "kind": "scene",
+  "title": "الربائب والحلائل",
+  "note": "الربيبة: بنت الزوجة من زوج آخر. والحليلة: الزوجة، والمراد هنا زوجة الابن. وكلتاهما من المحرمات في الزواج كما فصّلت الآية.",
+  "verse": "4:23",
+  "words": [
+   2816,
+   2817
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_rabwa",
   "file": "images/scenes/rabwa.jpg",
   "kind": "scene",
@@ -2975,6 +5173,24 @@
   "words": [
    2220,
    2641
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_rahn",
+  "file": "images/scenes/rahn.jpg",
+  "kind": "scene",
+  "title": "الدَّين والرهن",
+  "note": "تداينتم: تعاملتم بمال مؤجل. والرهان: أشياء ثمينة تبقى عند صاحب المال حتى يُسدَّد الدين. وكذلك كل نفس رهينة بعملها، أي محبوسة به.",
+  "verse": "2:283",
+  "words": [
+   162,
+   2655,
+   2659
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3000,6 +5216,23 @@
   "changes": null
  },
  {
+  "key": "scene_rajfa",
+  "file": "images/scenes/rajfa.jpg",
+  "kind": "scene",
+  "title": "الرجفة",
+  "note": "الرجفة: الزلزلة الشديدة. وتمور: تضطرب وتتحرك.",
+  "verse": "29:37",
+  "words": [
+   14,
+   1709
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_ramad",
   "file": "images/scenes/ramad.jpg",
   "kind": "scene",
@@ -3008,6 +5241,23 @@
   "verse": "14:18",
   "words": [
    3633
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ramim",
+  "file": "images/scenes/ramim.jpg",
+  "kind": "scene",
+  "title": "العظم الرميم",
+  "note": "الرميم والنخرة: العظام البالية المتفتتة. والذي خلقها أول مرة قادر على أن يحييها.",
+  "verse": "36:78",
+  "words": [
+   265,
+   1442
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3032,6 +5282,22 @@
   "changes": null
  },
  {
+  "key": "scene_raqim",
+  "file": "images/scenes/raqim.jpg",
+  "kind": "scene",
+  "title": "الرقيم",
+  "note": "لوح كُتبت فيه أسماء أصحاب الكهف. وقيل: الرقيم اسم الوادي أو الجبل الذي فيه الكهف.",
+  "verse": "18:9",
+  "words": [
+   1910
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_raqq",
   "file": "images/scenes/raqq.jpg",
   "kind": "scene",
@@ -3046,6 +5312,23 @@
    759,
    1382,
    2378
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_ratq_fatq",
+  "file": "images/scenes/ratq_fatq.jpg",
+  "kind": "scene",
+  "title": "الرتق والفتق",
+  "note": "كانت السماوات والأرض ملتصقتين، فلا مطر ينزل ولا نبات يخرج، ففصل الله بينهما، فنزل المطر ونبت الزرع.",
+  "verse": "21:30",
+  "words": [
+   2103,
+   2104
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3085,6 +5368,24 @@
   "words": [
    2363,
    2365
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_riba_sadaqa",
+  "file": "images/scenes/riba_sadaqa.jpg",
+  "kind": "scene",
+  "title": "الربا والصدقة",
+  "note": "الربا يتضاعف في الظاهر، لكن الله يمحقه، أي يذهب بركته. والصدقة يُربيها، أي يزيدها وينميها.",
+  "verse": "2:276",
+  "words": [
+   2650,
+   2651,
+   2743
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3187,6 +5488,39 @@
   "changes": null
  },
  {
+  "key": "scene_rum_map",
+  "file": "images/scenes/rum_map.jpg",
+  "kind": "scene",
+  "title": "الروم في أدنى الأرض",
+  "note": "غلبت فارسُ الرومَ في أقرب أرض الشام إلى فارس، ثم غلبت الروم بعد بضع سنين كما أخبر القرآن. وأدنى هنا: أقرب.",
+  "verse": "30:3",
+  "words": [
+   1727,
+   1728
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_saar",
+  "file": "images/scenes/saar.jpg",
+  "kind": "scene",
+  "title": "الصَّعَر",
+  "note": "أصل الصَّعَر داء يصيب الإبل فتلتوي أعناقها. ولا تصعّر خدك: لا تُمِل وجهك عن الناس تكبرًا عليهم.",
+  "verse": "31:18",
+  "words": [
+   1772
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_saat_layl",
   "file": "images/scenes/saat_layl.jpg",
   "kind": "scene",
@@ -3199,6 +5533,57 @@
    3497,
    3514,
    3528
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_sabt_hiyad",
+  "file": "images/scenes/sabt_hiyad.jpg",
+  "kind": "scene",
+  "title": "حيلة أصحاب السبت",
+  "note": "نُهوا عن الصيد يوم السبت، فاحتالوا: حفروا أحواضًا ونصبوا الشباك قبله، فدخلتها الحيتان يوم السبت وأخذوها بعده. فهذا عدوانهم في السبت.",
+  "verse": "7:163",
+  "words": [
+   2919,
+   3229
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_saduqat",
+  "file": "images/scenes/saduqat.jpg",
+  "kind": "scene",
+  "title": "الصَّدُقات: المهور",
+  "note": "الصَّدُقات: جمع صَدُقة، وهي المهر، وليست الصدقة التي تُعطى للفقير. ونِحلة: عطية واجبة عن طيب نفس.",
+  "verse": "4:4",
+  "words": [
+   2795,
+   2796
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_saeed_juruz",
+  "file": "images/scenes/saeed_juruz.jpg",
+  "kind": "scene",
+  "title": "كأن لم تغن بالأمس",
+  "note": "كأن لم تغن: كأنها لم تكن عامرة من قبل. والصعيد الجرز: التراب المستوي الذي لا نبات فيه.",
+  "verse": "10:24",
+  "words": [
+   1909,
+   3409
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3242,6 +5627,23 @@
   "changes": null
  },
  {
+  "key": "scene_saihun",
+  "file": "images/scenes/saihun.jpg",
+  "kind": "scene",
+  "title": "السائحون والسائحات",
+  "note": "السائحون هنا: الصائمون، وليس من السياحة المعروفة اليوم. وقيل: المسافرون في طاعة الله كالجهاد وطلب العلم.",
+  "verse": "9:112",
+  "words": [
+   699,
+   3381
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_salsal",
   "file": "images/scenes/salsal.jpg",
   "kind": "scene",
@@ -3275,6 +5677,22 @@
    912,
    1204,
    1760
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_samum",
+  "file": "images/scenes/samum.jpg",
+  "kind": "scene",
+  "title": "السَّموم",
+  "note": "السموم بفتح السين: الريح الشديدة الحرارة، وليست جمع سُمّ. والمراد في الآية حرّ النار، والرسم لريح الدنيا للتوضيح.",
+  "verse": "52:27",
+  "words": [
+   726
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3335,6 +5753,25 @@
   "changes": null
  },
  {
+  "key": "scene_sarh_firawn",
+  "file": "images/scenes/sarh_firawn.jpg",
+  "kind": "scene",
+  "title": "صرح فرعون",
+  "note": "الصرح: بناء عالٍ ظاهر، طلبه فرعون ليطّلع من أعلاه، أي ينظر ويُشرف. والأسباب: الطرق الموصلة إلى السماء في زعمه.",
+  "verse": "28:38",
+  "words": [
+   1179,
+   1180,
+   1181,
+   1659
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_sari",
   "file": "images/scenes/sari.jpg",
   "kind": "scene",
@@ -3363,6 +5800,22 @@
    34,
    36,
    37
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_sarmad",
+  "file": "images/scenes/sarmad.jpg",
+  "kind": "scene",
+  "title": "السرمد",
+  "note": "السرمد: الدائم الذي لا ينقطع. ولو جعل الله الليل سرمدًا لما جاء نهار بعده.",
+  "verse": "28:71",
+  "words": [
+   1676
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3408,6 +5861,47 @@
   "changes": null
  },
  {
+  "key": "scene_sawami_biya",
+  "file": "images/scenes/sawami_biya.jpg",
+  "kind": "scene",
+  "title": "الصوامع والبِيَع",
+  "note": "الصوامع: أماكن عبادة الرهبان، والبيع: كنائس النصارى. وذُكر معها في الآية الصلوات، وهي كنائس اليهود، والمساجد.",
+  "verse": "22:40",
+  "words": [
+   2185,
+   2186
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_sawt",
+  "file": "images/scenes/sawt.jpg",
+  "kind": "scene",
+  "title": "درجات الصوت",
+  "note": "الرِّكز والهمس والمخافتة والتخافت: الصوت الخفي. والغضّ: خفض الصوت. والجهار والجُؤار: رفعه.",
+  "verse": "17:110",
+  "words": [
+   38,
+   99,
+   876,
+   1776,
+   1904,
+   2028,
+   2075,
+   2224,
+   3705
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_sayl",
   "file": "images/scenes/sayl.jpg",
   "kind": "scene",
@@ -3445,6 +5939,22 @@
   "changes": null
  },
  {
+  "key": "scene_shaf",
+  "file": "images/scenes/shaf.jpg",
+  "kind": "scene",
+  "title": "الشفع والوتر",
+  "note": "الشفع: العدد الزوجي. والوتر: العدد الفردي. وقد أقسم الله بهما، وللمفسرين فيهما أقوال كثيرة.",
+  "verse": "89:3",
+  "words": [
+   401
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_shafaq",
   "file": "images/scenes/shafaq.jpg",
   "kind": "scene",
@@ -3453,6 +5963,22 @@
   "verse": "84:16",
   "words": [
    355
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_shajar_mushtabik",
+  "file": "images/scenes/shajar_mushtabik.jpg",
+  "kind": "scene",
+  "title": "شجر بينهم",
+  "note": "شجر: وقع من خلاف. ومنه سُمي الشجر لتداخل أغصانه بعضها في بعض.",
+  "verse": "4:65",
+  "words": [
+   2850
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3472,6 +5998,22 @@
    872,
    873,
    874
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_shawka",
+  "file": "images/scenes/shawka.jpg",
+  "kind": "scene",
+  "title": "ذات الشوكة",
+  "note": "الشوكة: القوة والسلاح. وكان أمام المسلمين يوم بدر: قافلة بلا سلاح يُعتد به، أو جيش مسلح. فأحبوا القافلة، وأراد الله لقاء الجيش.",
+  "verse": "8:7",
+  "words": [
+   3257
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3513,6 +6055,57 @@
   "changes": null
  },
  {
+  "key": "scene_shuub",
+  "file": "images/scenes/shuub.jpg",
+  "kind": "scene",
+  "title": "من الشعب إلى الفصيلة",
+  "note": "الشعب أوسع من القبيلة، ثم تتفرع القبيلة إلى عمائر وبطون وأفخاذ، ثم الفصيلة والعشيرة وهم أقرب الأقارب.",
+  "verse": "49:13",
+  "words": [
+   80,
+   606,
+   885
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_sibgha",
+  "file": "images/scenes/sibgha.jpg",
+  "kind": "scene",
+  "title": "الصبغة",
+  "note": "صبغة الله: دينه. سُمي صبغة لأن أثره يظهر على صاحبه كما يظهر الصبغ في الثوب.",
+  "verse": "2:138",
+  "words": [
+   2531
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_sidr_talh",
+  "file": "images/scenes/sidr_talh.jpg",
+  "kind": "scene",
+  "title": "سدر مخضود وطلح منضود",
+  "note": "المخضود: الذي أُزيل شوكه. والطلح: الموز في قول أكثر المفسرين. والمنضود: المتراكب بعضه فوق بعض. والرسم للتوضيح فقط.",
+  "verse": "56:28",
+  "words": [
+   794,
+   795
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_sinin",
   "file": "images/scenes/sinin.jpg",
   "kind": "scene",
@@ -3521,6 +6114,22 @@
   "verse": "7:130",
   "words": [
    3204
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_siqayat_hajj",
+  "file": "images/scenes/siqayat_hajj.jpg",
+  "kind": "scene",
+  "title": "سقاية الحاج",
+  "note": "السقاية هنا: تقديم الماء للحجاج في مكة، وكان يتولاها العباس رضي الله عنه.",
+  "verse": "9:19",
+  "words": [
+   3313
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3605,6 +6214,123 @@
   "changes": null
  },
  {
+  "key": "scene_sundus",
+  "file": "images/scenes/sundus.jpg",
+  "kind": "scene",
+  "title": "السندس والإستبرق",
+  "note": "السندس: الحرير الرقيق. والإستبرق: الحرير الغليظ. والرسم لما نعرفه في الدنيا للتوضيح فقط.",
+  "verse": "44:53",
+  "words": [
+   202,
+   203,
+   1068
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_sura_layl",
+  "file": "images/scenes/sura_layl.jpg",
+  "kind": "scene",
+  "title": "السير ليلًا",
+  "note": "أسرِ: سِر بهم ليلًا. خرج موسى عليه السلام ببني إسرائيل من مصر ليلًا متجهين إلى البحر.",
+  "verse": "44:23",
+  "words": [
+   1051
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_suradiq",
+  "file": "images/scenes/suradiq.jpg",
+  "kind": "scene",
+  "title": "السرادق",
+  "note": "السرادق: ما يحيط بالشيء من كل جهة، وأصله ما يُمدّ حول الخيمة من القماش. والمراد في الآية سور النار المحيط بأهلها. والرسم للتوضيح فقط.",
+  "verse": "18:29",
+  "words": [
+   1928
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tadhlil",
+  "file": "images/scenes/tadhlil.jpg",
+  "kind": "scene",
+  "title": "تذليل الأنعام",
+  "note": "ذلّل الله الأنعام مع قوتها، ولولا ذلك ما كان الناس لها مقرنين، أي قادرين على ضبطها. ومنها ركوبهم، أي ما يُركب، ومشارب، أي ألبان تُشرب.",
+  "verse": "36:72",
+  "words": [
+   983,
+   1439,
+   1440,
+   1441
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tafassuh",
+  "file": "images/scenes/tafassuh.jpg",
+  "kind": "scene",
+  "title": "التفسّح في المجالس",
+  "note": "التفسح: أن يتوسع الجالسون قليلًا حتى يجد القادم مكانًا.",
+  "verse": "58:11",
+  "words": [
+   599
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tafath",
+  "file": "images/scenes/tafath.jpg",
+  "kind": "scene",
+  "title": "قضاء التفث",
+  "note": "التفث: ما يكون على المُحرِم من وسخ وشعث. وقضاؤه: إزالته بعد التحلل بالحلق وقص الأظفار والاغتسال.",
+  "verse": "22:29",
+  "words": [
+   2169
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tahilla",
+  "file": "images/scenes/tahilla.jpg",
+  "kind": "scene",
+  "title": "تحلّة الأيمان",
+  "note": "التحلّة: الخروج من اليمين بكفارتها: إطعام عشرة مساكين، أو كسوتهم، أو تحرير رقبة، فمن لم يجد فصيام ثلاثة أيام.",
+  "verse": "66:2",
+  "words": [
+   694
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_taih",
   "file": "images/scenes/taih.jpg",
   "kind": "scene",
@@ -3613,6 +6339,22 @@
   "verse": "5:26",
   "words": [
    2967
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_takhawwuf",
+  "file": "images/scenes/takhawwuf.jpg",
+  "kind": "scene",
+  "title": "التخوّف: التنقّص",
+  "note": "التخوّف هنا: التنقّص، أي أن يصيبهم الهلاك شيئًا بعد شيء. وقيل: أن يأخذهم وهم خائفون يتوقعون العذاب.",
+  "verse": "16:47",
+  "words": [
+   3701
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3643,6 +6385,125 @@
   "changes": null
  },
  {
+  "key": "scene_tala",
+  "file": "images/scenes/tala.jpg",
+  "kind": "scene",
+  "title": "القمر يتلو الشمس",
+  "note": "تلاها: تبعها. فالقمر يتبع الشمس في الطلوع والغروب، ويظهر هلاله بعدها في أول الشهر.",
+  "verse": "91:2",
+  "words": [
+   429
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_talbis",
+  "file": "images/scenes/talbis.jpg",
+  "kind": "scene",
+  "title": "لبس الحق بالباطل",
+  "note": "اللبس: خلط شيئين حتى لا يتميز أحدهما من الآخر.",
+  "verse": "2:42",
+  "words": [
+   2454,
+   3044,
+   3080,
+   3117
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_talqaf",
+  "file": "images/scenes/talqaf.jpg",
+  "kind": "scene",
+  "title": "تلقف ما يأفكون",
+  "note": "خُيّل للناس من السحر أن الحبال والعصي تتحرك، وليس ذلك حقيقة. ثم صارت عصا موسى عليه السلام ثعبانًا عظيمًا يبتلع ما زوّروه.",
+  "verse": "20:69",
+  "words": [
+   2053,
+   2054,
+   2339,
+   2344
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tamhis",
+  "file": "images/scenes/tamhis.jpg",
+  "kind": "scene",
+  "title": "التمحيص",
+  "note": "التمحيص: التنقية والتخليص. كالذهب يُدخل النار فيتميز خبثه وينفصل عنه ويبقى خالصًا. وكذلك تُظهر الشدة الصادق من غيره.",
+  "verse": "3:141",
+  "words": [
+   2751,
+   2777
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tamwih",
+  "file": "images/scenes/tamwih.jpg",
+  "kind": "scene",
+  "title": "زخرف القول",
+  "note": "الزخرف في الأصل: الذهب. وزخرف القول: كلام مزيّن الظاهر باطل المعنى، كإناء رديء طُلي بالذهب.",
+  "verse": "6:112",
+  "words": [
+   3102
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tashriq",
+  "file": "images/scenes/tashriq.jpg",
+  "kind": "scene",
+  "title": "الأيام المعدودات",
+  "note": "الأيام المعدودات: أيام التشريق، وهي الحادي عشر والثاني عشر والثالث عشر من ذي الحجة. ومن تعجّل خرج من منى في اليوم الثاني منها.",
+  "verse": "2:203",
+  "words": [
+   2578
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tasrif",
+  "file": "images/scenes/tasrif.jpg",
+  "kind": "scene",
+  "title": "تصريف الرياح",
+  "note": "تصريف الرياح: تقليبها من جهة إلى جهة. فمنها الصَّبا من الشرق، والدَّبور من الغرب، والشمال والجنوب، ومنها اللين والشديد.",
+  "verse": "45:5",
+  "words": [
+   1074
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_tasrihun",
   "file": "images/scenes/tasrihun.jpg",
   "kind": "scene",
@@ -3664,6 +6525,41 @@
   "changes": null
  },
  {
+  "key": "scene_tatayyur",
+  "file": "images/scenes/tatayyur.jpg",
+  "kind": "scene",
+  "title": "التطيّر",
+  "note": "التطيّر: التشاؤم، وطائركم: شؤمكم. وأصله أن من أراد حاجة كان يُنفّر الطير، فإن أخذت يمينًا مضى، وإن أخذت شمالًا رجع. وقد أبطل الإسلام ذلك.",
+  "verse": "7:131",
+  "words": [
+   1407,
+   1408,
+   2409,
+   3205
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_tawarat",
+  "file": "images/scenes/tawarat.jpg",
+  "kind": "scene",
+  "title": "توارت بالحجاب",
+  "note": "توارت الشمس: غابت واستترت عن العين. والحجاب: ما سترها عند غروبها.",
+  "verse": "38:32",
+  "words": [
+   1537
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_tawd",
   "file": "images/scenes/tawd.jpg",
   "kind": "scene",
@@ -3677,6 +6573,22 @@
    2353,
    2461,
    3209
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_thalath_awrat",
+  "file": "images/scenes/thalath_awrat.jpg",
+  "kind": "scene",
+  "title": "ثلاث عورات",
+  "note": "ثلاثة أوقات يتخفف الناس فيها من ثيابهم: قبل صلاة الفجر، ووقت الظهيرة، وبعد صلاة العشاء. فلا يدخل فيها الصغار والمماليك إلا بإذن.",
+  "verse": "24:58",
+  "words": [
+   2291
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3742,6 +6654,23 @@
   "changes": null
  },
  {
+  "key": "scene_thubat",
+  "file": "images/scenes/thubat.jpg",
+  "kind": "scene",
+  "title": "ثُبات ومتحيّز إلى فئة",
+  "note": "انفروا ثُبات: جماعة بعد جماعة. أو جميعًا: جيشًا واحدًا. والمتحيّز إلى فئة: من رجع لينضم إلى جماعة من أصحابه، لا هاربًا.",
+  "verse": "4:71",
+  "words": [
+   2854,
+   3263
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_udwa",
   "file": "images/scenes/udwa.jpg",
   "kind": "scene",
@@ -3777,6 +6706,22 @@
   "changes": null
  },
  {
+  "key": "scene_uhud_map",
+  "file": "images/scenes/uhud_map.jpg",
+  "kind": "scene",
+  "title": "مقاعد القتال يوم أحد",
+  "note": "تبوّئ المؤمنين مقاعد للقتال: تُنزل كل جماعة في موضعها. وكان ذلك يوم أحد، والجبل خلفهم، والرماة على تل صغير.",
+  "verse": "3:121",
+  "words": [
+   2736
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_ukhdud",
   "file": "images/scenes/ukhdud.jpg",
   "kind": "scene",
@@ -3794,6 +6739,40 @@
   "changes": null
  },
  {
+  "key": "scene_umm_qura",
+  "file": "images/scenes/umm_qura.jpg",
+  "kind": "scene",
+  "title": "أمّ القرى",
+  "note": "أم القرى: أعظمها التي ترجع إليها القرى حولها. والمراد مكة، وقيل: المدينة الكبرى في كل ناحية.",
+  "verse": "28:59",
+  "words": [
+   1671
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_umma_mudda",
+  "file": "images/scenes/umma_mudda.jpg",
+  "kind": "scene",
+  "title": "أمّة: جماعة ومدّة",
+  "note": "تأتي «أمة» في القرآن بمعنى الجماعة من الناس، كما في ﴿وعلى أمم ممن معك﴾، وبمعنى المدة من الزمن، كما في ﴿وادكر بعد أمة﴾.",
+  "verse": "12:45",
+  "words": [
+   3453,
+   3479,
+   3552
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_urkud",
   "file": "images/scenes/urkud.jpg",
   "kind": "scene",
@@ -3803,6 +6782,24 @@
   "words": [
    1544,
    1545
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_usra",
+  "file": "images/scenes/usra.jpg",
+  "kind": "scene",
+  "title": "ساعة العسرة",
+  "note": "العسرة: الشدة والضيق، والمراد غزوة تبوك: صيف لاهب وطريق بعيد، وقلة في الماء والزاد والدواب. والظمأ: العطش، والموطئ: الأرض التي تدوسها الأقدام.",
+  "verse": "9:117",
+  "words": [
+   3384,
+   3387,
+   3388
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3846,6 +6843,55 @@
   "changes": null
  },
  {
+  "key": "scene_waraahum",
+  "file": "images/scenes/waraahum.jpg",
+  "kind": "scene",
+  "title": "وراءهم: أمامهم",
+  "note": "وراء هنا بمعنى أمام. فقد كان أمام السفينة في طريقها ملك يأخذ كل سفينة صالحة غصبًا من أصحابها.",
+  "verse": "18:79",
+  "words": [
+   1962
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_wasm",
+  "file": "images/scenes/wasm.jpg",
+  "kind": "scene",
+  "title": "الوسم",
+  "note": "الوسم: علامة بالكيّ كانت تُوضع على الإبل لتُعرف بها ولا تزول. و«سنسمه»: سنجعل له علامة لازمة يُعرف بها.",
+  "verse": "68:16",
+  "words": [
+   32
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_wazar",
+  "file": "images/scenes/wazar.jpg",
+  "kind": "scene",
+  "title": "الوَزَر",
+  "note": "الوَزَر: الجبل أو الحصن الذي يُلجأ إليه، وليس الوِزر بمعنى الذنب. ومثله الملتحد: الملجأ. ولا ملجأ من الله إلا إليه.",
+  "verse": "75:11",
+  "words": [
+   126,
+   174
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_wird",
   "file": "images/scenes/wird.jpg",
   "kind": "scene",
@@ -3857,6 +6903,75 @@
    1638,
    1640,
    1641
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_wizr",
+  "file": "images/scenes/wizr.jpg",
+  "kind": "scene",
+  "title": "الوِزر",
+  "note": "أصل الوِزر: الحِمل الثقيل، ثم قيل للذنب لأنه يُثقل صاحبه. والمثقلة: النفس التي أثقلتها ذنوبها.",
+  "verse": "35:18",
+  "words": [
+   1378,
+   1379,
+   1695
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_wusta",
+  "file": "images/scenes/wusta.jpg",
+  "kind": "scene",
+  "title": "الصلاة الوسطى",
+  "note": "الصلاة الوسطى: صلاة العصر، في أصح الأقوال. قبلها الفجر والظهر، وبعدها المغرب والعشاء.",
+  "verse": "2:238",
+  "words": [
+   2612
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_yabsut",
+  "file": "images/scenes/yabsut.jpg",
+  "kind": "scene",
+  "title": "يبسط الرزق ويقدر",
+  "note": "يبسط الرزق: يوسّعه. ويقدر: يضيّقه، وليس من القدرة هنا، والله يفعل ذلك لحكمة.",
+  "verse": "13:26",
+  "words": [
+   1115,
+   1116,
+   1687,
+   3611
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_yahimun",
+  "file": "images/scenes/yahimun.jpg",
+  "kind": "scene",
+  "title": "في كل واد يهيمون",
+  "note": "الهائم: من يمضي على وجهه بلا قصد. شُبّه به شعراء الباطل، يقولون في كل باب من الكلام بلا تمييز.",
+  "verse": "26:225",
+  "words": [
+   2384
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -3920,6 +7035,38 @@
   "changes": null
  },
  {
+  "key": "scene_yassaad",
+  "file": "images/scenes/yassaad.jpg",
+  "kind": "scene",
+  "title": "كأنما يصّعّد في السماء",
+  "note": "يصّعّد: يحاول الصعود بمشقة شديدة. شُبّه به ضيق الصدر عند من أعرض عن الإيمان.",
+  "verse": "6:125",
+  "words": [
+   3111
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_yujba",
+  "file": "images/scenes/yujba.jpg",
+  "kind": "scene",
+  "title": "يُجبى إليه ثمرات كل شيء",
+  "note": "مكة في وادٍ لا زرع فيه، والثمار تُجلب إليها من كل جهة. ويُجبى: يُجمع ويُحمل.",
+  "verse": "28:57",
+  "words": [
+   1669
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_zaan",
   "file": "images/scenes/zaan.jpg",
   "kind": "scene",
@@ -3963,6 +7110,22 @@
   "words": [
    1937,
    1938
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_zamharir",
+  "file": "images/scenes/zamharir.jpg",
+  "kind": "scene",
+  "title": "الزمهرير",
+  "note": "الزمهرير: البرد الشديد. وأهل الجنة لا يجدون فيها حر شمس ولا شدة برد. والرسم للتوضيح فقط.",
+  "verse": "76:13",
+  "words": [
+   196
   ],
   "author": "CS42.org",
   "licence": "CC0",
