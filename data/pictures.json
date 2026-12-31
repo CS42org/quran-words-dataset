@@ -1703,6 +1703,25 @@
   "changes": null
  },
  {
+  "key": "scene_atwar",
+  "file": "images/scenes/atwar.jpg",
+  "kind": "scene",
+  "title": "أطوار الخلق",
+  "note": "الأمشاج: ماء الرجل وماء المرأة مختلطين. ثم تصير النطفة علقة، وهي قطعة دم غليظ، ثم مضغة، ثم عظامًا ولحمًا. وهذه هي الأطوار.",
+  "verse": "71:14",
+  "words": [
+   102,
+   188,
+   288,
+   473
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_awrah",
   "file": "images/scenes/awrah.jpg",
   "kind": "scene",
@@ -2983,6 +3002,25 @@
   "changes": null
  },
  {
+  "key": "scene_idda",
+  "file": "images/scenes/idda.jpg",
+  "kind": "scene",
+  "title": "عدّة المطلقة",
+  "note": "العدة: مدة تنتظرها المرأة بعد الطلاق قبل أن تتزوج. فالتي تحيض ثلاثة قروء، والتي يئست أو لم تحض ثلاثة أشهر، والحامل حتى تضع حملها.",
+  "verse": "65:1",
+  "words": [
+   678,
+   680,
+   684,
+   686
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_iddikhar",
   "file": "images/scenes/iddikhar.jpg",
   "kind": "scene",
@@ -3078,6 +3116,23 @@
    2327,
    2328,
    3352
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_inqad",
+  "file": "images/scenes/inqad.jpg",
+  "kind": "scene",
+  "title": "أنقض ظهرك",
+  "note": "أصل الإنقاض: صوت الرحل حين يثقل عليه الحمل. والمعنى: أن الله وضع عن النبي ﷺ الحمل الذي أثقله.",
+  "verse": "94:2",
+  "words": [
+   462,
+   463
   ],
   "author": "CS42.org",
   "licence": "CC0",
@@ -4909,6 +4964,22 @@
   "changes": null
  },
  {
+  "key": "scene_qab",
+  "file": "images/scenes/qab.jpg",
+  "kind": "scene",
+  "title": "قاب قوسين",
+  "note": "القاب: المقدار. أي كان جبريل عليه السلام في قربه من النبي ﷺ بمقدار قوسين أو أقرب.",
+  "verse": "53:9",
+  "words": [
+   737
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
   "key": "scene_qalaid",
   "file": "images/scenes/qalaid.jpg",
   "kind": "scene",
@@ -4919,6 +4990,22 @@
    868,
    2934,
    2935
+  ],
+  "author": "CS42.org",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": null,
+  "changes": null
+ },
+ {
+  "key": "scene_qamis_dubur",
+  "file": "images/scenes/qamis_dubur.jpg",
+  "kind": "scene",
+  "title": "قُدّ من دُبُر",
+  "note": "قدّت: شقّت. وكان الشق في القميص من الخلف، فدلّ على براءة يوسف عليه السلام.",
+  "verse": "12:25",
+  "words": [
+   3538
   ],
   "author": "CS42.org",
   "licence": "CC0",

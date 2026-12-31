@@ -1,6 +1,6 @@
 # Quran Words Dataset · بيانات مفردات القرآن
 
-3,746 words from all 114 surahs of the Quran, each in its verse with a short Arabic meaning, three wrong answers for a quiz question, and, for 930 words, a picture. It is the data behind the free iPhone and iPad app [مفردات القرآن (Quran Words)](https://cs42.org/apps/quranwords/).
+3,746 words from all 114 surahs of the Quran, each in its verse with a short Arabic meaning, three wrong answers for a quiz question, and, for 942 words, a picture. It is the data behind the free iPhone and iPad app [مفردات القرآن (Quran Words)](https://cs42.org/apps/quranwords/).
 
 <p>
 <img src="images/scenes/barzakh.jpg" width="32%" alt="Fresh and salt water meeting without mixing">
@@ -28,7 +28,7 @@ This is a learning aid. The meanings are short forms and do not replace the book
 |---|---|
 | `data/words.json`, `data/words.csv` | One entry per word: the word, its verse, its meaning and the wrong answers |
 | `data/pictures.json`, `data/pictures.csv` | One entry per picture: title, note, the words it explains, author and licence |
-| `images/scenes/` | 342 drawn scenes, 1200 × 800 |
+| `images/scenes/` | 347 drawn scenes, 1200 × 800 |
 | `images/drawings/` | 39 simple drawings, 900 × 600 (a few are used under two titles) |
 | `images/photos/` | 33 photos, 900 × 600 |
 | `data/TANZIL_NOTICE.txt` | The notice that must stay with the verse text |
@@ -78,7 +78,7 @@ Two parts belong to others and keep their own terms. See [LICENSES.md](LICENSES.
 
 ## بالعربية
 
-بيانات 3746 كلمة من سور القرآن كلها، وعددها 114 سورة. لكل كلمة آيتها ومعنى مختصر وثلاث إجابات خاطئة لسؤال اختبار، ومع 930 كلمة صورة توضّح معناها. وهي بيانات تطبيق [مفردات القرآن](https://cs42.org/apps/quranwords/) المجاني.
+بيانات 3746 كلمة من سور القرآن كلها، وعددها 114 سورة. لكل كلمة آيتها ومعنى مختصر وثلاث إجابات خاطئة لسؤال اختبار، ومع 942 كلمة صورة توضّح معناها. وهي بيانات تطبيق [مفردات القرآن](https://cs42.org/apps/quranwords/) المجاني.
 
 ### المصادر والتواصل
 
